@@ -1,0 +1,15 @@
+{
+  "name": "practiceproject",
+  "version": "1.0.0",
+  "description": "basic project",
+  "license": "ISC",
+  "author": "shubham",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "\"\""
+  },
+  "dependencies": {
+    "ejs": "^4.0.1"
+  }
+}

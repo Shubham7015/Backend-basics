@@ -1,0 +1,16 @@
+Authentication vs. Authorization:
+- Authentication: The process of verifying who a user is (e.g., via username and password).
+- Authorization: The process of verifying what a user has permission to do (e.g., access levels, roles).
+
+Cookie-Based Sessions:
+1. User logs in with credentials.
+2. Server verifies credentials and creates a session in the database or memory.
+3. Server sends a Session ID to the client via a 'Set-Cookie' HTTP header.
+4. The browser stores the cookie and automatically sends it with every subsequent request to the same domain.
+5. Server receives the cookie, looks up the Session ID, and identifies the user.
+
+Bcrypt:
+- A password-hashing function designed for security.
+- Salting: Automatically generates a random salt to protect against rainbow table attacks.
+- Key Stretching: Uses a configurable "cost factor" to make the hashing process slow, protecting against brute-force attacks.
+- Usage: Never store plain-text passwords; hash them with Bcrypt before saving to the database, and use Bcrypt's compare function to verify login attempts.
